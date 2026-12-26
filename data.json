@@ -1,0 +1,10 @@
+[
+ {"name":"Altare","type":"container","card_required":false,"duration":"long-term","regions":["Singapore"],"spec":"4GiB RAM / 1.25 vCPU / 15GiB disk","verify":"Google + Discord + phone","notes":"Daily check-in bolts; extra port costs bolts","url":"https://altare.gg"},
+ {"name":"InstaBox","type":"container","card_required":false,"duration":"long-term","regions":["unknown"],"spec":"4 vCPU / 8GiB RAM / 20GiB disk","verify":"Google/GitHub OAuth","notes":"Idle auto-pause, session cap; not always-on","url":"https://instabox.sh"},
+ {"name":"Hoody Free","type":"container","card_required":false,"duration":"long-term","regions":["Singapore","multiple"],"spec":"shared 2 core / 3GB / 20GB, 10Mbps","verify":"email/GitHub/Google","notes":"No public IPv4; HTTPS port links","url":"https://hoody.com"},
+ {"name":"GoLXC Plan A","type":"vps","card_required":false,"duration":"permanent","regions":["unknown"],"spec":"1 core / 256MB / 5GB, NAT + 5 ports","verify":"manual review","notes":"Small spec","url":"https://golxc.com"},
+ {"name":"Vyce Cloud","type":"vps","card_required":false,"duration":"long-term","regions":["Asia","Europe"],"spec":"free tier, capacity limited","verify":"account signup","notes":"Asia often full; check stock","url":"https://vyce.cloud"},
+ {"name":"Oracle Cloud Always Free","type":"vps","card_required":true,"duration":"permanent","regions":["Tokyo","Singapore","multiple"],"spec":"Ampere up to 4 core / 24GB","verify":"credit card","notes":"Great spec, card gate","url":"https://www.oracle.com/cloud/free/"},
+ {"name":"AWS Free Plan","type":"cloud","card_required":true,"duration":"6 months","regions":["Tokyo","Singapore","multiple"],"spec":"credits for EC2 etc.","verify":"payment method may be required","notes":"Credits expire; account closes after free plan","url":"https://aws.amazon.com/free/"},
+ {"name":"Tencent Cloud Lighthouse Trial","type":"vps","card_required":false,"duration":"3 months","regions":["Singapore","Tokyo"],"spec":"2 core / 2GB trial","verify":"identity verification","notes":"International site new-user trial","url":"https://www.tencentcloud.com/act/pro/FreeTier"}
+]
