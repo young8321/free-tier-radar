@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>free-tier 雷达</title>
+<style>
+body{font-family:system-ui,sans-serif;margin:0;background:#0b1220;color:#e8eefc}
+main{max-width:960px;margin:auto;padding:24px}
+h1{font-size:32px} .sub{color:#9fb3d9}
+.filters button{margin:4px;padding:8px 14px;border-radius:999px;border:1px solid #35507f;background:#13233f;color:#e8eefc;cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin-top:16px}
+.card{background:#111c31;border:1px solid #24365a;border-radius:16px;padding:16px}
+.score{float:right;background:#2f7fc1;border-radius:999px;padding:2px 10px;font-size:14px}
+.meta{color:#9fd0ff} .notes{color:#b8c6e2;font-size:14px} a{color:#7cc4ff}
+</style></head><body><main>
+<h1>free-tier 雷达</h1>
+<p class="sub">免费服务器 / 免费额度榜单：要不要绑卡、能用多久、地区和验证门槛一目了然。条款会变，开通前以官网为准。</p>
+<div class="filters">
+<button onclick="filter('all')">全部</button>
+<button onclick="filter('nocard')">不用卡</button>
+<button onclick="filter('long')">长期/永久</button>
+<button onclick="filter('near')">地区近</button>
+</div>
+<section class="grid"><article class="card" data-card="false" data-duration="long-term" data-regions="Asia,Europe">
+<h2>Vyce Cloud <span class="score">9</span></h2>
+<p class="meta">不用卡 · long-term · Asia, Europe</p>
+<p>free tier, capacity limited</p>
+<p class="notes">验证：account signup<br>Asia often full; check stock</p>
+<a href="https://vyce.cloud" target="_blank" rel="noopener">官网</a>
+</article>
+<article class="card" data-card="false" data-duration="long-term" data-regions="Singapore">
+<h2>Altare <span class="score">8</span></h2>
+<p class="meta">不用卡 · long-term · Singapore</p>
+<p>4GiB RAM / 1.25 vCPU / 15GiB disk</p>
+<p class="notes">验证：Google + Discord + phone<br>Daily check-in bolts; extra port costs bolts</p>
+<a href="https://altare.gg" target="_blank" rel="noopener">官网</a>
+</article>
+<article class="card" data-card="false" data-duration="long-term" data-regions="Singapore,multiple">
+<h2>Hoody Free <span class="score">8</span></h2>
+<p class="meta">不用卡 · long-term · Singapore, multiple</p>
+<p>shared 2 core / 3GB / 20GB, 10Mbps</p>
+<p class="notes">验证：email/GitHub/Google<br>No public IPv4; HTTPS port links</p>
+<a href="https://hoody.com" target="_blank" rel="noopener">官网</a>
+</article>
+<article class="card" data-card="false" data-duration="permanent" data-regions="unknown">
+<h2>GoLXC Plan A <span class="score">7</span></h2>
+<p class="meta">不用卡 · permanent · unknown</p>
+<p>1 core / 256MB / 5GB, NAT + 5 ports</p>
+<p class="notes">验证：manual review<br>Small spec</p>
+<a href="https://golxc.com" target="_blank" rel="noopener">官网</a>
+</article>
+<article class="card" data-card="false" data-duration="long-term" data-regions="unknown">
+<h2>InstaBox <span class="score">6</span></h2>
+<p class="meta">不用卡 · long-term · unknown</p>
+<p>4 vCPU / 8GiB RAM / 20GiB disk</p>
+<p class="notes">验证：Google/GitHub OAuth<br>Idle auto-pause, session cap; not always-on</p>
+<a href="https://instabox.sh" target="_blank" rel="noopener">官网</a>
+</article>
+<article class="card" data-card="true" data-duration="permanent" data-regions="Tokyo,Singapore,multiple">
+<h2>Oracle Cloud Always Free <span class="score">6</span></h2>
+<p class="meta">要卡 · permanent · Tokyo, Singapore, multiple</p>
+<p>Ampere up to 4 core / 24GB</p>
+<p class="notes">验证：credit card<br>Great spec, card gate</p>
+<a href="https://www.oracle.com/cloud/free/" target="_blank" rel="noopener">官网</a>
+</article>
+<article class="card" data-card="false" data-duration="3 months" data-regions="Singapore,Tokyo">
+<h2>Tencent Cloud Lighthouse Trial <span class="score">6</span></h2>
+<p class="meta">不用卡 · 3 months · Singapore, Tokyo</p>
+<p>2 core / 2GB trial</p>
+<p class="notes">验证：identity verification<br>International site new-user trial</p>
+<a href="https://www.tencentcloud.com/act/pro/FreeTier" target="_blank" rel="noopener">官网</a>
+</article>
+<article class="card" data-card="true" data-duration="6 months" data-regions="Tokyo,Singapore,multiple">
+<h2>AWS Free Plan <span class="score">2</span></h2>
+<p class="meta">要卡 · 6 months · Tokyo, Singapore, multiple</p>
+<p>credits for EC2 etc.</p>
+<p class="notes">验证：payment method may be required<br>Credits expire; account closes after free plan</p>
+<a href="https://aws.amazon.com/free/" target="_blank" rel="noopener">官网</a>
+</article>
+</section>
+</main>
+<script>
+function filter(kind){
+  document.querySelectorAll('.card').forEach(c=>{
+    let show=true;
+    if(kind==='nocard') show=c.dataset.card==='false';
+    if(kind==='long') show=['long-term','permanent'].includes(c.dataset.duration);
+    if(kind==='near') show=/Singapore|Tokyo|Hong Kong|Asia/.test(c.dataset.regions);
+    c.style.display=show?'':'none';
+  });
+}
+</script></body></html>
