@@ -11,7 +11,7 @@
 | 名称 | 地区 | 注意 |
 |---|---|---|
 | Vyce Cloud | 亚洲/欧洲 | 亚洲库存未确认，官网曾显示 Full |
-| Altare | 新加坡 | 每日奖励需关联 Matador（已代替 Discord，2026-12-28 关联授权故障中） |
+| Altare | 新加坡 | 每日奖励需关联 Matador（已代替 Discord；2026-12-28 上午授权故障、当天已修复，首次关联送 500 bolts） |
 | GoLXC Plan A | 未公布 | 永久免费但规格小、需人工审核 |
 | Hoody Free | 不能选 | 无公网 IPv4 |
 | Railway Free | 不能选 | PaaS 不是 VPS，会睡眠 |
