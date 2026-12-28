@@ -6,12 +6,12 @@
 
 **在线榜单：https://young8321.github.io/free-tier-radar/**（可按不用卡、地区近、长期免费筛选）
 
-## 先看这几个（不用卡 + 长期，2026-12-27 核对）
+## 先看这几个（不用卡 + 长期，2026-12-28 核对）
 
 | 名称 | 地区 | 注意 |
 |---|---|---|
 | Vyce Cloud | 亚洲/欧洲 | 亚洲库存未确认，官网曾显示 Full |
-| Altare | 新加坡 | 需 Google + Discord + 手机验证 |
+| Altare | 新加坡 | 每日奖励需关联 Matador（已代替 Discord，2026-12-28 关联授权故障中） |
 | GoLXC Plan A | 未公布 | 永久免费但规格小、需人工审核 |
 | Hoody Free | 不能选 | 无公网 IPv4 |
 | Railway Free | 不能选 | PaaS 不是 VPS，会睡眠 |
