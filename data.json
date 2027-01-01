@@ -1,12 +1,179 @@
 [
- {"name": "Altare", "type": "container", "card_required": false, "duration": "long-term", "regions": ["Singapore"], "spec": "4GiB RAM / 1.25 vCPU / 15GiB disk", "verify": "Google + phone; bolts/daily rewards need linked Matador account (replaced Discord, checked 2026-12-28)", "notes": "Daily check-in bolts require Matador link (+500 bolts on first link); extra port costs bolts; linking OAuth was broken earlier on 2026-12-28 (app does not exist) and fixed the same day; running apps were unaffected", "url": "https://altare.gg"},
- {"name": "InstaBox", "type": "container", "card_required": true, "duration": "long-term", "regions": ["unknown"], "spec": "4 vCPU / 8GiB RAM / 20GiB disk", "verify": "Google/GitHub OAuth + card check for new free accounts (uncharged, since 2026-12-23; older accounts skip it)", "notes": "Idle auto-pause, session cap; not always-on", "url": "https://instabox.sh"},
- {"name": "Hoody Free", "type": "container", "card_required": false, "duration": "long-term", "regions": ["unknown"], "spec": "shared 2 core / 3GB / 20GB, 10Mbps", "verify": "email/GitHub/Google", "notes": "Free plan cannot choose region (checked 2026-12-26); no public IPv4, HTTPS port links", "url": "https://hoody.com"},
- {"name": "GoLXC Plan A", "type": "vps", "card_required": false, "duration": "permanent", "regions": ["unknown"], "spec": "1 core / 256MB / 5GB, NAT + 5 ports", "verify": "manual review", "notes": "Small spec; manual provisioning may be slow; location not published", "url": "https://hoster.my.id/register/"},
- {"name": "Vyce Cloud", "type": "vps", "card_required": false, "duration": "long-term", "regions": ["Asia", "Europe"], "spec": "Vps-Mini 1 core / 2GB / 6GB, public IPv6 + 20 ports", "verify": "GitHub account at least 30 days old, no card", "notes": "Manual dashboard renewal; stopped 3 days = deleted; Europe/Asia showed Full on 2026-12-01 crawl, live stock unconfirmed 2026-12-27", "url": "https://vyce.cloud"},
- {"name": "Oracle Cloud Always Free", "type": "vps", "card_required": true, "duration": "permanent", "regions": ["Tokyo", "Singapore", "multiple"], "spec": "Ampere A1 up to 2 OCPU / 12GB total (checked 2026-12-27)", "verify": "credit card", "notes": "Card gate; idle instances may be reclaimed; capacity often limited", "url": "https://www.oracle.com/cloud/free/"},
- {"name": "AWS Free Plan", "type": "cloud", "card_required": true, "duration": "6 months", "regions": ["Tokyo", "Singapore", "multiple"], "spec": "up to $200 credits ($100 + up to $100 tasks) for EC2 etc.", "verify": "payment method may be required", "notes": "Account closes 6 months after opening or when credits run out; no charge unless upgraded", "url": "https://aws.amazon.com/free/"},
- {"name": "Tencent Cloud Lighthouse Trial", "type": "vps", "card_required": false, "duration": "3 months", "regions": ["Singapore", "Tokyo"], "spec": "2 core / 2GB trial", "verify": "identity verification", "notes": "International site new-user trial; CVM 2C4G 3-month trial also listed 2026-12-27; renew before expiry or it ends", "url": "https://www.tencentcloud.com/act/pro/FreeTier"},
- {"name": "Railway Free", "type": "container", "card_required": false, "duration": "long-term", "regions": ["unknown"], "spec": "$5 usage/month; up to 3 services, 1 vCPU / 0.5GB each, 0.5GB volume", "verify": "account signup, no card", "notes": "PaaS not VPS; services sleep after 5-10 min without outbound traffic; no region choice on Free; credit resets monthly, no rollover (checked 2026-12-27)", "url": "https://docs.railway.com/pricing/free-plan"},
- {"name": "Simafri Free VPS", "type": "vps", "card_required": false, "duration": "long-term", "regions": ["Europe"], "spec": "0.5 vCPU / 512MB RAM + 512MB swap / 3GB NVMe, 100GB/mo, public IPv6", "verify": "name + email, own paid domain (TXT verify), project review queue", "notes": "No end date while 'Powered by Simafri VPS' credit stays on site homepage; one per domain; proxies/VPN/relays banned; EU only (checked 2026-12-30)", "url": "https://www.simafri.com/sg/free-vps/"}
+ {
+  "name": "Altare",
+  "type": "container",
+  "card_required": false,
+  "duration": "long-term",
+  "regions": [
+   "Singapore"
+  ],
+  "spec": "4GiB RAM / 1.25 vCPU / 15GiB disk",
+  "verify": "Google + phone; bolts/daily rewards need linked Matador account (replaced Discord, checked 2026-12-28)",
+  "notes": "Daily check-in bolts require Matador link (+500 bolts on first link); extra port costs bolts; linking OAuth was broken earlier on 2026-12-28 (app does not exist) and fixed the same day; running apps were unaffected",
+  "url": "https://altare.gg"
+ },
+ {
+  "name": "InstaBox",
+  "type": "container",
+  "card_required": true,
+  "duration": "long-term",
+  "regions": [
+   "unknown"
+  ],
+  "spec": "4 vCPU / 8GiB RAM / 20GiB disk",
+  "verify": "Google/GitHub OAuth + card check for new free accounts (uncharged, since 2026-12-23; older accounts skip it)",
+  "notes": "Idle auto-pause, session cap; not always-on",
+  "url": "https://instabox.sh"
+ },
+ {
+  "name": "Hoody Free",
+  "type": "container",
+  "card_required": false,
+  "duration": "long-term",
+  "regions": [
+   "unknown"
+  ],
+  "spec": "shared 2 core / 3GB / 20GB, 10Mbps",
+  "verify": "email/GitHub/Google",
+  "notes": "Free plan cannot choose region (checked 2026-12-26); no public IPv4, HTTPS port links",
+  "url": "https://hoody.com"
+ },
+ {
+  "name": "GoLXC Plan A",
+  "type": "vps",
+  "card_required": false,
+  "duration": "permanent",
+  "regions": [
+   "unknown"
+  ],
+  "spec": "1 core / 256MB / 5GB, NAT + 5 ports",
+  "verify": "manual review",
+  "notes": "Small spec; manual provisioning may be slow; location not published",
+  "url": "https://hoster.my.id/register/"
+ },
+ {
+  "name": "Vyce Cloud",
+  "type": "vps",
+  "card_required": false,
+  "duration": "long-term",
+  "regions": [
+   "Asia",
+   "Europe"
+  ],
+  "spec": "Vps-Mini 1 core / 2GB / 6GB, public IPv6 + 20 ports",
+  "verify": "GitHub account at least 30 days old, no card",
+  "notes": "Manual dashboard renewal; stopped 3 days = deleted; Europe/Asia showed Full on 2026-12-01 crawl, live stock unconfirmed 2027-01-01",
+  "url": "https://vyce.cloud"
+ },
+ {
+  "name": "Oracle Cloud Always Free",
+  "type": "vps",
+  "card_required": true,
+  "duration": "permanent",
+  "regions": [
+   "Tokyo",
+   "Singapore",
+   "multiple"
+  ],
+  "spec": "Ampere A1 up to 2 OCPU / 12GB total (checked 2026-12-27)",
+  "verify": "credit card",
+  "notes": "Card gate; idle instances may be reclaimed; capacity often limited",
+  "url": "https://www.oracle.com/cloud/free/"
+ },
+ {
+  "name": "AWS Free Plan",
+  "type": "cloud",
+  "card_required": true,
+  "duration": "6 months",
+  "regions": [
+   "Tokyo",
+   "Singapore",
+   "multiple"
+  ],
+  "spec": "up to $200 credits ($100 + up to $100 tasks) for EC2 etc.",
+  "verify": "payment method may be required",
+  "notes": "Account closes 6 months after opening or when credits run out; no charge unless upgraded",
+  "url": "https://aws.amazon.com/free/"
+ },
+ {
+  "name": "Tencent Cloud Lighthouse Trial",
+  "type": "vps",
+  "card_required": false,
+  "duration": "3 months",
+  "regions": [
+   "Singapore",
+   "Tokyo"
+  ],
+  "spec": "2 core / 2GB trial",
+  "verify": "identity verification",
+  "notes": "International site new-user trial; CVM 2C4G 3-month trial also listed 2026-12-27; renew before expiry or it ends",
+  "url": "https://www.tencentcloud.com/act/pro/FreeTier"
+ },
+ {
+  "name": "Railway Free",
+  "type": "container",
+  "card_required": false,
+  "duration": "long-term",
+  "regions": [
+   "unknown"
+  ],
+  "spec": "$5 usage/month; up to 3 services, 1 vCPU / 0.5GB each, 0.5GB volume",
+  "verify": "account signup, no card",
+  "notes": "PaaS not VPS; services sleep after 5-10 min without outbound traffic; no region choice on Free; credit resets monthly, no rollover (checked 2026-12-27)",
+  "url": "https://docs.railway.com/pricing/free-plan"
+ },
+ {
+  "name": "Simafri Free VPS",
+  "type": "vps",
+  "card_required": false,
+  "duration": "long-term",
+  "regions": [
+   "Europe"
+  ],
+  "spec": "0.5 vCPU / 512MB RAM + 512MB swap / 3GB NVMe, 100GB/mo, public IPv6",
+  "verify": "name + email, own paid domain (TXT verify), project review queue",
+  "notes": "No end date while 'Powered by Simafri VPS' credit stays on site homepage; one per domain; proxies/VPN/relays banned; EU only (checked 2026-12-30)",
+  "url": "https://www.simafri.com/sg/free-vps/"
+ },
+ {
+  "name": "NeoHeberg Free VPS",
+  "type": "vps",
+  "card_required": false,
+  "duration": "long-term",
+  "regions": [
+   "Paris"
+  ],
+  "spec": "0.25 vCPU / 512MB RAM / 5GB SSD, 250GB/mo, public IPv6 only",
+  "verify": "email verification, no card; one free VPS per account",
+  "notes": "Container in Paris, IPv6-only (no IPv4/NAT egress); manual renewal, may be stopped for inactivity/overload; terms updated 2026-12-29, checked 2026-12-31",
+  "url": "https://neoheberg.fr/en/help/vps/creer-son-premier-vps"
+ },
+ {
+  "name": "Vertex Nodes",
+  "type": "vps",
+  "card_required": false,
+  "duration": "long-term",
+  "regions": [
+   "Los Angeles",
+   "Chicago",
+   "Amsterdam"
+  ],
+  "spec": "2 vCores / 4GB RAM / 50GB disk KVM, free IPv6",
+  "verify": "Discord login, no card, no invite wall",
+  "notes": "Subject to regional capacity; IPv6 only free (dedicated IPv4 = 2500 BOLTs prepaid); no published retention/end-date promise; checked official page 2026-12-31",
+  "url": "https://vertexnodes.top/vps"
+ },
+ {
+  "name": "KmerHosting Free VPS",
+  "type": "vps",
+  "card_required": false,
+  "duration": "long-term",
+  "regions": [
+   "France"
+  ],
+  "spec": "1 vCPU / 256MB RAM / 3GB disk LXC, 3GB/mo traffic, shared IPv4 + 1 TCP/UDP port",
+  "verify": "account request + approval, no card; one per account",
+  "notes": "Free indefinitely if used at least once every 7 days (stopped after 7 idle days, deleted after 30 more); personal VPN allowed; tiny 3GB/mo traffic, France only; checked official docs 2027-01-01",
+  "url": "https://kmerhosting.com/docs/services/free-vps"
+ }
 ]
